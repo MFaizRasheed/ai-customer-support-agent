@@ -1,0 +1,114 @@
+2026-06-11 14:58:25 | INFO | support_agent | chat:128 | Chat request from session: test123
+2026-06-11 15:01:00 | INFO | support_agent | lifespan:18 | Starting application...
+2026-06-11 15:01:00 | INFO | support_agent | lifespan:21 | Database initialized
+2026-06-11 15:01:16 | INFO | support_agent | lifespan:28 | RAG index built
+2026-06-11 15:01:16 | INFO | support_agent | lifespan:33 | Application ready
+2026-06-11 15:16:11 | INFO | support_agent | cleanup_old_sessions:82 | Cleanup: deleted 0 conversations older than 30 days
+2026-06-11 15:16:52 | INFO | support_agent | cleanup:165 | Manual cleanup triggered: 30 days for conversations, 90 days for tickets
+2026-06-11 15:16:52 | INFO | support_agent | cleanup_old_sessions:82 | Cleanup: deleted 0 conversations older than 30 days
+2026-06-11 15:16:52 | INFO | support_agent | cleanup_old_tickets:85 | Cleanup: deleted 0 resolved tickets older than 90 days
+2026-06-11 15:28:13 | WARNING | support_agent | check_input:74 | Input blocked: profanity detected - 'fuck'
+2026-06-11 15:28:13 | WARNING | support_agent | check_input:84 | Input blocked: illegal request detected - pattern: \b(hack|breach|steal|phish|scam)\b
+2026-06-11 15:28:13 | WARNING | support_agent | check_input:74 | Input blocked: profanity detected - 'ass'
+2026-06-11 15:29:12 | INFO | support_agent | chat:129 | Chat request from session: test
+2026-06-11 15:29:12 | WARNING | support_agent | check_input:74 | Input blocked: profanity detected - 'fuck'
+2026-06-11 15:29:12 | WARNING | support_agent | ask_agent:57 | Input blocked for session test: profanity
+2026-06-11 15:29:12 | INFO | support_agent | chat:129 | Chat request from session: test
+2026-06-11 15:29:12 | WARNING | support_agent | check_input:84 | Input blocked: illegal request detected - pattern: \b(hack|breach|steal|phish|scam)\b
+2026-06-11 15:29:12 | WARNING | support_agent | ask_agent:57 | Input blocked for session test: illegal
+2026-06-11 15:29:12 | INFO | support_agent | chat:129 | Chat request from session: test
+2026-06-11 15:29:12 | INFO | support_agent | create_ticket:35 | Created ticket 1 for session test
+2026-06-11 15:39:45 | INFO | support_agent | chat:141 | Chat request from session: test
+2026-06-11 15:39:45 | WARNING | support_agent | check_input:74 | Input blocked: profanity detected - 'hell'
+2026-06-11 15:39:45 | WARNING | support_agent | ask_agent:57 | Input blocked for session test: profanity
+2026-06-11 15:39:46 | INFO | support_agent | chat:141 | Chat request from session: test
+2026-06-11 15:39:46 | WARNING | support_agent | check_input:74 | Input blocked: profanity detected - 'hell'
+2026-06-11 15:39:46 | WARNING | support_agent | ask_agent:57 | Input blocked for session test: profanity
+2026-06-11 15:39:46 | INFO | support_agent | chat:141 | Chat request from session: test
+2026-06-11 15:39:46 | WARNING | support_agent | check_input:74 | Input blocked: profanity detected - 'hell'
+2026-06-11 15:39:46 | WARNING | support_agent | ask_agent:57 | Input blocked for session test: profanity
+2026-06-11 15:39:46 | INFO | support_agent | chat:141 | Chat request from session: test
+2026-06-11 15:39:46 | WARNING | support_agent | check_input:74 | Input blocked: profanity detected - 'hell'
+2026-06-11 15:39:46 | WARNING | support_agent | ask_agent:57 | Input blocked for session test: profanity
+2026-06-11 15:39:46 | INFO | support_agent | chat:141 | Chat request from session: test
+2026-06-11 15:39:46 | WARNING | support_agent | check_input:74 | Input blocked: profanity detected - 'hell'
+2026-06-11 15:39:46 | WARNING | support_agent | ask_agent:57 | Input blocked for session test: profanity
+2026-06-11 15:41:13 | INFO | support_agent | chat:141 | Chat request from session: test0
+2026-06-11 15:41:19 | INFO | support_agent | chat:141 | Chat request from session: test1
+2026-06-11 15:41:22 | INFO | support_agent | chat:141 | Chat request from session: test2
+2026-06-11 15:41:25 | INFO | support_agent | chat:141 | Chat request from session: test3
+2026-06-11 15:41:28 | INFO | support_agent | chat:141 | Chat request from session: test4
+2026-06-11 15:41:31 | INFO | support_agent | chat:141 | Chat request from session: test5
+2026-06-11 15:41:34 | INFO | support_agent | chat:141 | Chat request from session: test6
+2026-06-11 15:41:36 | INFO | support_agent | chat:141 | Chat request from session: test7
+2026-06-11 15:41:37 | INFO | support_agent | chat:141 | Chat request from session: test8
+2026-06-11 15:41:40 | INFO | support_agent | chat:141 | Chat request from session: test9
+2026-06-11 15:41:42 | INFO | support_agent | chat:141 | Chat request from session: test10
+2026-06-11 15:41:44 | INFO | support_agent | chat:141 | Chat request from session: test11
+2026-06-11 15:41:47 | INFO | support_agent | chat:141 | Chat request from session: test12
+2026-06-11 15:41:49 | INFO | support_agent | chat:141 | Chat request from session: test13
+2026-06-11 15:41:51 | INFO | support_agent | chat:141 | Chat request from session: test14
+2026-06-11 15:42:12 | INFO | support_agent | chat:141 | Chat request from session: test15
+2026-06-11 15:42:16 | INFO | support_agent | chat:141 | Chat request from session: test16
+2026-06-11 15:42:18 | INFO | support_agent | chat:141 | Chat request from session: test17
+2026-06-11 15:42:20 | INFO | support_agent | chat:141 | Chat request from session: test18
+2026-06-11 15:42:22 | INFO | support_agent | chat:141 | Chat request from session: test19
+2026-06-11 15:42:24 | INFO | support_agent | chat:141 | Chat request from session: test20
+2026-06-11 15:42:26 | INFO | support_agent | chat:141 | Chat request from session: test21
+2026-06-11 15:42:29 | INFO | support_agent | chat:141 | Chat request from session: test22
+2026-06-11 15:42:31 | INFO | support_agent | chat:141 | Chat request from session: test23
+2026-06-11 15:42:34 | INFO | support_agent | chat:141 | Chat request from session: test24
+2026-06-11 15:42:36 | INFO | support_agent | chat:141 | Chat request from session: test25
+2026-06-11 15:42:39 | INFO | support_agent | chat:141 | Chat request from session: test26
+2026-06-11 15:42:41 | INFO | support_agent | chat:141 | Chat request from session: test27
+2026-06-11 15:42:43 | INFO | support_agent | chat:141 | Chat request from session: test28
+2026-06-11 15:42:46 | INFO | support_agent | chat:141 | Chat request from session: test29
+2026-06-11 15:42:49 | INFO | support_agent | chat:141 | Chat request from session: test30
+2026-06-11 15:42:52 | INFO | support_agent | chat:141 | Chat request from session: test31
+2026-06-11 15:43:06 | INFO | support_agent | chat:141 | Chat request from session: test32
+2026-06-11 15:43:08 | INFO | support_agent | chat:141 | Chat request from session: test33
+2026-06-11 15:43:11 | INFO | support_agent | chat:141 | Chat request from session: test34
+2026-06-11 15:43:43 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:43:52 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:43:55 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:12 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:16 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:20 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:24 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:28 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:31 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:33 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:36 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:41 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:44 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:45 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:47 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:49 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:51 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:44:59 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:45:04 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:45:06 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:45:09 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:45:11 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 15:45:13 | INFO | support_agent | chat:141 | Chat request from session: rapid_test
+2026-06-11 16:00:49 | INFO | support_agent | chat:154 | Chat request from session: test_session
+2026-06-11 16:01:27 | INFO | support_agent | chat:154 | Chat request from session: test_session
+2026-06-11 16:01:32 | INFO | support_agent | chat:154 | Chat request from session: test_session
+2026-06-11 16:01:40 | INFO | support_agent | delete_chat_session:210 | Deleted 6 messages for session test_session
+2026-06-11 16:04:41 | INFO | support_agent | chat:154 | Chat request from session: ticket_test
+2026-06-11 16:04:41 | INFO | support_agent | create_ticket:38 | Created ticket 2 for session ticket_test
+2026-06-11 16:04:41 | INFO | support_agent | update_ticket_status:144 | Updated ticket 2 status to IN_PROGRESS
+2026-06-11 16:04:41 | WARNING | support_agent | http_exception_handler:103 | HTTP error: 400 - Invalid status. Must be one of: ['OPEN', 'IN_PROGRESS', 'RESOLVED', 'CLOSED']
+2026-06-11 16:13:34 | INFO | support_agent | chat:154 | Chat request from session: metadata_test
+2026-06-11 16:13:34 | INFO | support_agent | create_ticket:38 | Created ticket 3 for session metadata_test
+2026-06-11 16:14:25 | INFO | support_agent | chat:154 | Chat request from session: metadata_test2
+2026-06-11 16:47:57 | INFO | support_agent | lifespan:27 | Starting application...
+2026-06-11 16:47:57 | INFO | support_agent | lifespan:30 | Database initialized
+2026-06-11 16:48:12 | INFO | support_agent | lifespan:37 | RAG index built
+2026-06-11 16:48:12 | INFO | support_agent | lifespan:42 | Application ready
+2026-06-11 16:49:21 | INFO | support_agent | update_ticket_status:144 | Updated ticket 2 status to CLOSED
+2026-06-11 16:49:25 | INFO | support_agent | update_ticket_status:144 | Updated ticket 3 status to CLOSED
+2026-06-11 16:49:28 | INFO | support_agent | update_ticket_status:144 | Updated ticket 1 status to CLOSED
+2026-06-11 16:49:49 | INFO | support_agent | chat:155 | Chat request from session: 1ffdfda9-3470-46d1-9ac9-51befe3d9119
+2026-06-11 16:50:24 | INFO | support_agent | chat:155 | Chat request from session: 1ffdfda9-3470-46d1-9ac9-51befe3d9119
+2026-06-11 16:51:38 | INFO | support_agent | chat:155 | Chat request from session: 1ffdfda9-3470-46d1-9ac9-51befe3d9119

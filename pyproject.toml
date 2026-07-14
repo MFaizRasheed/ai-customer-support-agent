@@ -1,0 +1,25 @@
+[project]
+name = "ai-customer-support-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "axios>=0.4.0",
+    "ddf>=0.0.0",
+    "ddg>=0.2.2",
+    "ddgs>=9.14.4",
+    "faiss-cpu>=1.14.2",
+    "fastapi[standard]",
+    "googlesearch-python>=1.3.0",
+    "httpx2>=2.4.0",
+    "numpy>=2.4.6",
+    "ollama",
+    "openai>=2.41.1",
+    "pydantic>=2.13.4",
+    "pypdf>=6.13.2",
+    "python-dotenv",
+    "reportlab>=4.5.1",
+    "sentence-transformers>=5.5.1",
+    "slowapi>=0.1.9",
+]

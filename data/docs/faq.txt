@@ -1,0 +1,10 @@
+Frequently Asked Questions
+
+Q: How can I contact support?
+A: Email support@company.com
+
+Q: What are your business hours?
+A: Monday to Friday, 9 AM to 5 PM.
+
+Q: How do I reset my password?
+A: Use the password reset page.
